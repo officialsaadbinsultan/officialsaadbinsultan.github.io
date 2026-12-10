@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://township227go-coder.github.io/sitemap.xml
+Sitemap: https://officialsaadbinsultan.github.io/sitemap.xml
